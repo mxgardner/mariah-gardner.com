@@ -71,7 +71,6 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .project-image { position: relative; display: grid; place-items: center; aspect-ratio: 1.15; overflow: hidden; text-decoration: none; }
 .image-label { position: absolute; bottom: 12px; left: 15px; font-size: 8px; letter-spacing: .08em; text-transform: uppercase; }
-.image-arrow { position: absolute; right: 12px; bottom: 10px; font-size: 19px; }
 .project-image > div { transition: transform 180ms ease; }
 .project-image:hover > div { transform: translateY(-4px); }
 .visual-research { background: var(--sage-deep); color: var(--ink); }
@@ -115,6 +114,12 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .project > p { margin-top: 10px; font-size: 13px; line-height: 1.85; color: var(--muted); }
 .project > .project-recognition { color: var(--oxblood); font-size: 11px; }
 .project-recognition span { margin-right: 4px; }
+/* Award seal: stuck to the corner of a card image like a sticker */
+.award-badge { position: absolute; z-index: 3; top: 10px; right: 10px; display: grid; place-items: center; width: clamp(38px, 3.2vw, 46px); aspect-ratio: 1; color: #e2c48a; transform: rotate(10deg); filter: drop-shadow(1px 3px 0 #0b0b0b26); transition: transform 220ms ease; }
+.award-badge::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--oxblood); clip-path: polygon(50.0% 0.0%, 55.0% 5.3%, 61.1% 1.3%, 64.9% 7.5%, 71.7% 5.0%, 73.9% 11.9%, 81.2% 10.9%, 81.8% 18.2%, 89.1% 18.8%, 88.1% 26.1%, 95.0% 28.3%, 92.5% 35.1%, 98.7% 38.9%, 94.7% 45.0%, 100.0% 50.0%, 94.7% 55.0%, 98.7% 61.1%, 92.5% 64.9%, 95.0% 71.7%, 88.1% 73.9%, 89.1% 81.2%, 81.8% 81.8%, 81.2% 89.1%, 73.9% 88.1%, 71.7% 95.0%, 64.9% 92.5%, 61.1% 98.7%, 55.0% 94.7%, 50.0% 100.0%, 45.0% 94.7%, 38.9% 98.7%, 35.1% 92.5%, 28.3% 95.0%, 26.1% 88.1%, 18.8% 89.1%, 18.2% 81.8%, 10.9% 81.2%, 11.9% 73.9%, 5.0% 71.7%, 7.5% 64.9%, 1.3% 61.1%, 5.3% 55.0%, 0.0% 50.0%, 5.3% 45.0%, 1.3% 38.9%, 7.5% 35.1%, 5.0% 28.3%, 11.9% 26.1%, 10.9% 18.8%, 18.2% 18.2%, 18.8% 10.9%, 26.1% 11.9%, 28.3% 5.0%, 35.1% 7.5%, 38.9% 1.3%, 45.0% 5.3%); }
+.award-badge::after { content: ""; position: absolute; inset: 12%; z-index: -1; border: 1px dashed #e2c48a80; border-radius: 50%; }
+.award-badge svg { width: 54%; height: 54%; }
+.project-image:hover .award-badge { transform: rotate(-8deg) scale(1.12); }
 
 .section-number { font: 11px var(--sans); color: var(--muted); letter-spacing: .08em; white-space: nowrap; }
 
@@ -164,7 +169,6 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .case-fields p { max-width: 60ch; font-size: 14px; color: var(--muted); }
 .case-fields p + p { margin-top: 10px; }
 .case-fields strong { color: var(--ink); font-weight: 600; }
-.pinky-visual { background: var(--blush); }
 /* Live tool embed */
 .embed-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 24px; }
 .embed-heading h2 { margin: 0; font-size: 26px; }
@@ -219,15 +223,14 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .screen-shot img { display: block; width: 100%; height: auto; }
 .cad-form { width: 27%; aspect-ratio: 1; border: 1px solid var(--moss); transform: rotate(-20deg) skew(12deg); position: relative; }
 .cad-form::after { content: ""; position: absolute; inset: 7px -8px -8px 7px; border: 1px solid var(--moss); }
-.planet-visual { background: var(--sand); }
 .planet-form { display: block; position: relative; width: 30%; aspect-ratio: 1; border: 1px solid var(--moss); border-radius: 50%; }
 .planet-form::before, .planet-form::after { content: ""; position: absolute; border: 1px solid var(--moss); border-radius: 50%; }
 .planet-form::before { inset: 0 28%; }
 .planet-form::after { inset: 28% 0; }
 .software-grid { row-gap: 56px; }
-.gwc-visual { background: var(--sage-wash); }
-.hsnt-visual { background: var(--blush); }
-.quantum-visual { background: var(--sand); }
+/* Surfaces follow grid position (sage, sand, blush per row), so cards can be reordered freely */
+.software-grid .project:nth-child(3n+2) .software-visual { background: var(--sand); }
+.software-grid .project:nth-child(3n) .software-visual { background: var(--blush); }
 .unfinished-mark { font: clamp(30px, 4vw, 52px)/1 var(--serif); color: var(--oxblood); }
 
 /* Creative practice: a staggered collection within the existing palette. */
@@ -235,7 +238,7 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .creative-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .creative-image { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 5; overflow: hidden; text-decoration: none; }
 .creative-image .collage-label { z-index: 2; }
-.creative-image > :is(.filmstrip, .manuscript) { transition: transform 260ms ease; }
+.creative-image > .filmstrip { transition: transform 260ms ease; }
 .creative-card h3 { font-size: clamp(20px, 1.8vw, 26px); letter-spacing: -.025em; }
 .creative-card h3 a { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; text-decoration: none; }
 .creative-card h3 a span { font: 17px var(--sans); }
@@ -251,15 +254,21 @@ h2 { font-size: clamp(35px, 3.7vw, 52px); line-height: 1.15; letter-spacing: -.0
 .filmstrip img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .film-visual:hover .filmstrip { transform: rotate(-1deg) translateY(-4px); }
 .writing-visual { background: var(--sage-deep); }
-.manuscript { position: relative; display: flex; flex-direction: column; gap: 9px; width: 62%; aspect-ratio: 8.5 / 11; padding: 14% 12% 10%; background: var(--paper-light); box-shadow: var(--print-shadow); transform: rotate(3deg); }
-.manuscript-title { margin-bottom: 8px; font: italic clamp(15px, 1.7vw, 22px)/1.1 var(--serif); text-align: center; color: var(--ink); }
-.manuscript i { display: block; height: 2px; background: #0b0b0b2e; }
-.manuscript i:nth-of-type(1) { margin-left: 12%; }
-.manuscript i:nth-of-type(4) { width: 64%; }
-.manuscript i:nth-of-type(5) { margin-left: 12%; }
-.manuscript i:nth-of-type(8) { width: 40%; }
-.manuscript-page { margin-top: auto; font-size: 8px; letter-spacing: .1em; text-align: center; color: var(--muted); }
-.writing-visual:hover .manuscript { transform: rotate(0deg) translateY(-4px); }
+/* Creative Writing card: the cloth-bound book from the writing page, resting on a loose page */
+.writing-visual { container-type: inline-size; }
+.book-thumb { position: relative; width: 52%; aspect-ratio: 46 / 62.6; transition: transform 260ms ease; }
+.thumb-page, .thumb-cover { position: absolute; inset: 0; transition: transform 260ms ease; }
+.thumb-page { display: flex; flex-direction: column; gap: .35em; padding: 13% 10%; background: #fbf7ee; box-shadow: var(--print-shadow); color: var(--ink); font: 2.5cqw/1.35 var(--serif); white-space: nowrap; overflow: hidden; transform: translate(-30%, -9%) rotate(-7deg); }
+.thumb-page-title { margin-bottom: .9em; font-style: italic; font-size: 3.1cqw; }
+.thumb-gap { margin-top: .9em; }
+.thumb-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3cqw; padding: 8%; background: linear-gradient(90deg, #00000038 0 5%, #ffffff14 5% 6.5%, transparent 6.5%), repeating-linear-gradient(45deg, #ffffff08 0 2px, transparent 2px 5px), repeating-linear-gradient(-45deg, #00000012 0 2px, transparent 2px 5px), var(--oxblood); color: #e2c48a; text-align: center; border-radius: 1px 3px 3px 1px; box-shadow: 3px 7px 0 #0b0b0b26, 0 1px 3px #0b0b0b33; transform: translate(16%, 7%) rotate(4deg); }
+.thumb-cover::before { content: ""; position: absolute; inset: 7% 8% 7% 11%; border: 1px solid #e2c48a80; outline: 1px solid #e2c48a40; outline-offset: -5px; pointer-events: none; }
+.thumb-kicker { font-size: max(7px, 1.7cqw); letter-spacing: .3em; text-transform: uppercase; }
+.thumb-title { font: italic 6.4cqw/1.05 var(--serif); letter-spacing: -.02em; }
+.thumb-rule { width: 22%; height: 1px; background: currentColor; }
+.thumb-author { font: 2.7cqw var(--serif); letter-spacing: .04em; }
+.writing-visual:hover .thumb-cover { transform: translate(19%, 4%) rotate(2deg); }
+.writing-visual:hover .thumb-page { transform: translate(-33%, -11%) rotate(-9deg); }
 .clay-visual { background: var(--sand); }
 .clay-visual .collage-label { color: var(--oxblood); }
 .creative-section { background: var(--paper-light); border-block: 1px solid var(--line); }
