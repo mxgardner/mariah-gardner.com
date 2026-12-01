@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research on generative AI as a tool for documentation and speculation across material practices.">
+  <meta name="description" content="Case by Case: using AI image generation to recover undocumented moments and speculate on new forms in slip-cast ceramics. ACM C&amp;C 2026.">
   <title>Case by Case — Mariah Gardner</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,61 +17,82 @@
   <main id="main" class="wrapper">
     <article aria-labelledby="project-title">
       <header class="case-intro">
-        <p class="eyebrow">02 / Generative AI / Creative practice · 2026</p>
+        <p class="eyebrow">Research / Generative AI / Ceramics · 2026</p>
         <h1 id="project-title">Case by Case</h1>
         <p class="case-full-title">Case by Case: Generative AI as a Tool for Documentation and Speculation Across Material Practices</p>
-        <p>Research on generative AI as a tool for documentation and speculation across material practices.</p>
+        <p>Some of the most important moments in making never get photographed. Through a slip-cast ceramic enclosure for an Arduino, we used AI image generation to recover what went undocumented and to speculate on forms we never had time to try.</p>
       </header>
+
       <figure class="case-figure">
         <img src="assets/casebycase/vision.png" width="4909" height="2611" alt="Generated images of ceramic workflows: a microcontroller mold library of plaster molds on shelving; a slipcasting workflow of pouring slip into a mold, carving the cast, and attaching feet to a case; and a glazed microcontroller case with a cream lid and dark blue base.">
-        <figcaption><span class="figure-label">Fig. 1</span>Speculating on a practice: a microcontroller mold library, a slipcasting workflow, and a glazed microcontroller case.</figcaption>
+        <figcaption><span class="figure-label">Fig. 1</span>A speculative ceramic prototyping workflow: a library of plaster molds for common boards, slip-cast forms modified by carving and attachment, and a glazed, fired enclosure. (Midjourney v7)</figcaption>
       </figure>
-      <!-- Project facts supplied by Mariah. Bracketed prompts mark information still to add. -->
+
       <dl class="case-metadata">
-      <dt>Authors</dt><dd>Mariah Gardner, Adam G. Emerson, Cesar Torres</dd>
-      <dt>Publication</dt><dd>ACM Creativity &amp; Cognition (C&amp;C), 2026</dd>
-      <dt>Paper</dt><dd><a href="https://doi.org/10.1145/3803784.3804485">Read the paper <span aria-hidden="true">↗</span></a><br><span class="doi">DOI: 10.1145/3803784.3804485</span></dd>
-      <dt>My contributions</dt><dd>[To add: your specific responsibilities and contributions.]</dd>
+        <dt>Authors</dt><dd>Mariah Gardner, Adam G. Emerson, Cesar Torres</dd>
+        <dt>Publication</dt><dd>ACM Creativity &amp; Cognition (C&amp;C ’26), London</dd>
+        <dt>Paper</dt><dd><a href="https://doi.org/10.1145/3803784.3804485">Read the paper <span aria-hidden="true">↗</span></a><br><span class="doi">DOI: 10.1145/3803784.3804485</span></dd>
+        <dt>My role</dt><dd>First author</dd>
       </dl>
-      <div class="case-section">
-        <p class="eyebrow">A research story in progress</p>
-        <p class="case-status">Bracketed notes mark content still to add.</p>
-        <div class="case-fields">
-      <section aria-labelledby="question-title">
-        <h2 id="question-title">The question</h2>
-        <p>[To add: the research question, motivation, and scope of the material practices considered.]</p>
+
+      <section class="case-section" aria-labelledby="question-title">
+        <p class="eyebrow">The question</p>
+        <h2 id="question-title">What happens to the parts of making nobody photographs?</h2>
+        <p>In HCI and maker culture, prototypes travel as images, renders, and downloadable files. A 3D print practically documents itself: slicer previews, time-lapses, and STLs show every step. Slower crafts don’t work that way. In ceramics, change happens inside a mold or over days of drying, and the critical moments often need both hands.</p>
+        <p>Practices that can’t produce clean intermediate images risk looking less rigorous. We asked whether generative imagery, checked carefully against what actually happened, could help these practices take part in research conversations without flattening their complexity.</p>
       </section>
-      <section aria-labelledby="approach-title">
-        <h2 id="approach-title">The approach</h2>
-        <p>[To add: the methods, documentation and speculation activities, and your personal contributions. No specific methods are assumed here.]</p>
-      </section>
-      <section aria-labelledby="emerged-title">
-        <h2 id="emerged-title">What emerged</h2>
-        <p>[To add: evidence-backed findings, examples, and the limits of what the research establishes.]</p>
-      </section>
-      <section aria-labelledby="next-title">
-        <h2 id="next-title">What comes next</h2>
-        <p>[To add: your reflections, open questions, and possible future directions.]</p>
-      </section>
-        </div>
-      </div>
-      <section class="case-section" aria-labelledby="figures-title">
-        <p class="eyebrow">From the paper</p>
-        <h2 id="figures-title">Documentation and speculation</h2>
-        <div class="case-gallery">
+
+      <section class="case-section" aria-labelledby="case-title">
+        <p class="eyebrow">The case</p>
+        <h2 id="case-title">Making the Frankencase</h2>
+        <p>The Frankencase is a slip-cast ceramic enclosure for an Arduino Uno. A printed case is the maker-space “hello world”, so making one in clay tests what a slower, more forgiving process can offer. Unlike a print, a slip-cast body stays open to change after it leaves the mold.</p>
+        <div class="case-split">
+          <ol class="motion-steps is-stacked">
+            <li><h3>Plaster molds</h3><p>A 3D-printed positive modeled in OpenSCAD took several mold strategies to release. The model matched the Arduino’s dimensions, but clay shrinks as it dries and fires, and the finished case no longer fit the board.</p></li>
+            <li><h3>Feet and a handle</h3><p>Slip-cast feet wouldn’t release, so they were hand-rolled and attached instead. The walls looked thick but were thin and fragile once dry, and several feet detached. The handle, attached to the thicker lid, held.</p></li>
+            <li><h3>Ports and vents</h3><p>Carving USB ports weakened the walls in ways that weren’t visible at first. Thin vent louvers kept snapping, until the breakage was consolidated into a single oval: a new form proposed by failure.</p></li>
+          </ol>
           <figure class="case-figure">
-            <img src="assets/casebycase/combination.png" width="3998" height="2254" loading="lazy" alt="A four-column diagram: photographic documentation of a dark blue glazed ceramic case, Thingiverse models of a white toy car and a pink rose, Midjourney prompts asking to combine objects into a ceramic case shaped like a car or with the rose as a handle, and the resulting generated ceramic cases.">
-            <figcaption><span class="figure-label">Fig. 2</span>Combining objects: photographic documentation and a Thingiverse model are paired with a Midjourney prompt to produce an output speculation.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="assets/casebycase/contraint.png" width="5092" height="2752" loading="lazy" alt="Generated ceramic cases labelled basic prompt, first hand account, grounded by reference, and overly constrained; below, original documentation of a blue ceramic case, a Thingiverse car model, a basic prompt, and the resulting car-shaped case.">
-            <figcaption><span class="figure-label">Fig. 3</span>How prompting shapes the output: a basic prompt, a first-hand account, grounding by reference, and an overly constrained result.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="assets/casebycase/recovery.png" width="4728" height="1056" loading="lazy" alt="Four generated images of grey cast forms around electronics, labelled first person account, GPT meta prompt, material model, and scene separation.">
-            <figcaption><span class="figure-label">Fig. 4</span>Four prompting strategies: first-person account, GPT meta prompt, material model, and scene separation.</figcaption>
+            <img src="assets/casebycase/thumb-documentation.jpg" width="700" height="492" loading="lazy" alt="The finished Frankencase: a glossy dark blue ceramic box with a coil handle on its lid, four round hand-rolled feet, and a port opening carved into its side.">
+            <figcaption><span class="figure-label">Fig. 2</span>The finished Frankencase, glazed and fired. Photos like this were taken only at irregular intervals, which left gaps in the record.</figcaption>
           </figure>
         </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="workflow-title">
+        <p class="eyebrow">The workflow</p>
+        <h2 id="workflow-title">Two ways to use a generated image</h2>
+        <p>Every generated image was treated as a provisional visual hypothesis, not a record. Prompts drew on phone photos, field notes, and first-hand accounts, and each output was checked against the physical evidence.</p>
+        <ol class="motion-steps">
+          <li><h3>Recovery</h3><p>Rebuilding moments that went unphotographed, like a vent snapping. First-person accounts were turned into structured prompts, split into scenes, and paired with the photos that did exist. Images that contradicted known material behavior were discarded.</p></li>
+          <li><h3>Speculation</h3><p>Exploring forms that time and material constraints had ruled out, especially feet and handles. Prompts were given progressively richer references, or photos of the finished case were combined with Thingiverse models. These images were treated as open possibilities.</p></li>
+        </ol>
+        <figure class="case-figure">
+          <img src="assets/casebycase/recovery.png" width="4728" height="1056" loading="lazy" alt="Four generated images of grey cast forms around electronics, labelled first person account, GPT meta prompt, material model, and scene separation.">
+          <figcaption><span class="figure-label">Fig. 3</span>Recovering an undocumented stage: a first-person account, a GPT-structured prompt, ceramic state descriptions added, and the narrative split into scenes. Each step grew more specific and materially accurate.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/casebycase/contraint.png" width="5092" height="2752" loading="lazy" alt="Generated ceramic cases labelled basic prompt, first hand account, grounded by reference, and overly constrained; below, original documentation of a blue ceramic case, a Thingiverse car model, a basic prompt, and the resulting car-shaped case.">
+          <figcaption><span class="figure-label">Fig. 4</span>Two speculation strategies. Top: more specific prompts add coherence, until they constrain speculation. Bottom: combining project photos with an outside reference yields a hybrid form. (Midjourney v7)</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section" aria-labelledby="emerged-title">
+        <p class="eyebrow">What emerged</p>
+        <h2 id="emerged-title">Useful for speculation, unreliable as evidence</h2>
+        <ol class="motion-steps">
+          <li><h3>Describe the clay, don’t name it</h3><p>Terms like “leather hard” or “bone dry” encode precise states, but the model mixed up their cues, adding powdery debris to wet clay. Brief sensory descriptions of how the clay should look worked better, and became a small material glossary.</p></li>
+          <li><h3>Bias as a provocation</h3><p>The model pulled toward smooth, commercial forms like vases and soap dishes, and struggled to merge “craft” and “tech” in one object. For speculation, those mismatches were useful: they made the design space’s assumptions visible.</p></li>
+          <li><h3>Not an analysis tool</h3><p>Cutaway diagrams of wall thickness looked convincingly technical but were geometrically meaningless. Image models complete visual patterns. They don’t reason about space or material.</p></li>
+          <li><h3>Expertise still decides</h3><p>Generated images didn’t replace material reasoning. Hands-on experience was still needed to judge what was plausible. Their value was in surfacing hidden assumptions and widening the record.</p></li>
+        </ol>
+      </section>
+
+      <section class="case-section" aria-labelledby="next-title">
+        <p class="eyebrow">What comes next</p>
+        <h2 id="next-title">A richer vocabulary for slow making</h2>
+        <p>The preliminary material glossary could grow into a fuller ontology that models transitions, fracture patterns, and tool–material interactions, giving generative outputs firmer material grounding.</p>
+        <p>All experiments used Midjourney, so other models, or future ones with stronger spatial grounding, may behave differently. The larger aim is for slower, less visually legible fabrication methods like slip casting to circulate more fully within HCI.</p>
       </section>
     </article>
     <p class="case-return"><a class="text-link" href="index.html#work">← Back to selected research</a></p>

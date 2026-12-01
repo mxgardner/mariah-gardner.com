@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A website for the Girls Who Code chapter at UT Arlington, where a school of koi swims behind the page using procedural animation: every fish is driven by a constrained spine, not keyframes.">
   <title>Girls Who Code Website — Mariah Gardner</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -49,7 +50,7 @@
 
       <div class="case-section"><div class="case-fields">
           <section aria-labelledby="field-1"><h2 id="field-1">Project overview</h2><p>A website for Girls Who Code at the University of Texas at Arlington. The home page is the animated koi tank, with links to Who We Are, Get Involved, and the chapter calendar. I started the project in May 2025 and built out the animation in November 2025.</p></section>
-          <section aria-labelledby="field-2"><h2 id="field-2">Why procedural animation</h2><p>Procedural fish never play back a loop. No two visits look the same, and the fish respond to visitors through feeding. [To add: why you chose this approach for the chapter's site.]</p></section>
+          <section aria-labelledby="field-2"><h2 id="field-2">Why procedural animation</h2><p>Procedural fish never play back a loop. No two visits look the same, and the fish respond to visitors through feeding.</p></section>
           <section aria-labelledby="field-3"><h2 id="field-3">Technologies used</h2><p>React 19 with React Router for the pages, and p5.js (through react-p5) for the canvas animation. Built with Create React App and deployed on Vercel.</p></section>
           <section aria-labelledby="field-4"><h2 id="field-4">Technical implementation</h2><p>The animation is split into small classes. <strong>Chain</strong> handles the spine and its bend limits. <strong>Fish</strong> draws the koi from the spine. <strong>SketchFish</strong> controls wandering and edge turns, <strong>FishFood</strong> handles the pellets, and <strong>Canvas</strong> runs the tank, feeding, and water effects. The code is commented line by line, including an explanation of each p5.js function it uses, so someone new to creative coding can follow it.</p></section>
           <section aria-labelledby="field-5"><h2 id="field-5">My contributions</h2><p>I built the site, including the procedural animation system, the feeding interaction, the water effects, and the pages.</p></section>

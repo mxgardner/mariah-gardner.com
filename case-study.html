@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An exploration of thermoplastic materials using fuse beads, connecting material exploration, creative computing, and research through design.">
+  <meta name="description" content="Beadle, a bricolage toolkit for exploring 3D-printed thermoplastics with fuse beads. Best Paper Honorable Mention at ACM C&amp;C 2026.">
   <title>Beadle — Mariah Gardner</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,74 +17,92 @@
   <main id="main" class="wrapper">
     <article aria-labelledby="project-title">
       <header class="case-intro">
-        <p class="eyebrow">01 / Material exploration / HCI · 2026</p>
+        <p class="eyebrow">Research / Material exploration / HCI · 2026</p>
         <h1 id="project-title">Beadle</h1>
-        <p class="case-full-title">Beadle: Exploring, Perceiving, and Redesigning Thermoplastic Materials using Fuse Beads</p>
-        <p>An exploration of thermoplastic materials using fuse beads, connecting material exploration, creative computing, and research through design.</p>
+        <p class="case-full-title">Beadle: A Bricolage Toolkit for Exploring, Perceiving, and Redesigning Thermoplastic Materiads using Fuse Beads</p>
+        <p>Digital modeling tools tend to hide how a material will feel, flex, or fail. Beadle takes a familiar craft, fuse beads, and turns it into a hands-on way to explore 3D-printed thermoplastics before committing to a full print.</p>
+        <p class="award">Best Paper Honorable Mention · C&amp;C 2026</p>
       </header>
+
       <figure class="case-figure">
         <img src="assets/beadle/teaser.png" width="2402" height="577" alt="Three panels. A: a fuse-bead piece made from magnetic PLA, wooden PLA, conductive PLA, flexible TPU, and conductive TPU beads. B: a grid of twelve black fused-bead swatches with different hole patterns, some with light-blue beads. C: the Beadle CAD interface showing a 5 by 5 bead layout matching one swatch.">
-        <figcaption><span class="figure-label">Fig. 1</span>Beadle overview: (A) 3D-printed fuse beads in different thermoplastic materials, (B) fused-bead swatches, and (C) the design tool used to lay them out.</figcaption>
+        <figcaption><span class="figure-label">Fig. 1</span>The Beadle toolkit: (A) thermoplastics printed as fuse beads, (B) a gallery of materiads for side-by-side comparison, and (C) the design tool that translates bead layouts into printable files.</figcaption>
       </figure>
-      <!-- Project facts supplied by Mariah. Bracketed prompts mark information still to add. -->
+
       <dl class="case-metadata">
-      <dt>Authors</dt><dd>Mariah Gardner, Nasir Rakib, Cesar Torres</dd>
-      <dt>Publication</dt><dd>ACM Creativity &amp; Cognition (C&amp;C), 2026</dd>
-      <dt>Paper</dt><dd><a href="https://doi.org/10.1145/3803784.3807542">Read the paper <span aria-hidden="true">↗</span></a><br><span class="doi">DOI: 10.1145/3803784.3807542</span></dd>
-      <dt>Recognition</dt><dd>Best Paper Honorable Mention</dd>
-      <dt>My contributions</dt><dd>[To add: your specific responsibilities and contributions.]</dd>
+        <dt>Authors</dt><dd>Mariah Gardner, Mohammad Abu Nasir Rakib, Cesar Torres</dd>
+        <dt>Publication</dt><dd>ACM Creativity &amp; Cognition (C&amp;C ’26), London</dd>
+        <dt>Paper</dt><dd><a href="https://doi.org/10.1145/3803784.3807542">Read the paper <span aria-hidden="true">↗</span></a><br><span class="doi">DOI: 10.1145/3803784.3807542</span></dd>
+        <dt>Recognition</dt><dd>Best Paper Honorable Mention</dd>
+        <dt>My role</dt><dd>First author</dd>
       </dl>
-      <div class="case-section">
-        <p class="eyebrow">A research story in progress</p>
-        <p class="case-status">Bracketed notes mark content still to add.</p>
-        <div class="case-fields">
-      <section aria-labelledby="question-title">
-        <h2 id="question-title">The question</h2>
-        <p>[To add: the research question and motivation behind exploring thermoplastic materials using fuse beads.]</p>
+
+      <section class="case-section" aria-labelledby="question-title">
+        <p class="eyebrow">The question</p>
+        <h2 id="question-title">How do you get a feel for a material you’ve never touched?</h2>
+        <p>Desktop 3D printing supports a growing range of thermoplastics: conductive, flexible, magnetic, wood-filled. Yet most shared designs still default to rigid PLA and ABS. Simulation-driven CAD abstracts material behavior away, and a full print forces an early commitment to geometry and material before you know how either will behave.</p>
+        <p>We approached this through <em>bricolage</em>: making by recombining whatever materials, tools, and knowledge are at hand. Instead of asking designers to predict material behavior, we wanted to put a repertoire of materials within reach, where it can be handled, compared, and reworked.</p>
       </section>
-      <section aria-labelledby="approach-title">
-        <h2 id="approach-title">The approach</h2>
-        <p>[To add: the research process, methods, material explorations, and your personal contributions. Distinguish your work from the team’s shared work.]</p>
-      </section>
-      <section aria-labelledby="emerged-title">
-        <h2 id="emerged-title">What emerged</h2>
-        <p>[To add: findings supported by the paper, examples of material explorations, and what they helped you understand.]</p>
-      </section>
-      <section aria-labelledby="next-title">
-        <h2 id="next-title">What comes next</h2>
-        <p>[To add: limitations, reflections, and directions you would like to explore next.]</p>
-      </section>
-        </div>
-      </div>
-      <section class="case-section" aria-labelledby="figures-title">
-        <p class="eyebrow">From the paper</p>
-        <h2 id="figures-title">Material explorations</h2>
-        <div class="case-gallery">
-          <figure class="case-figure is-narrow">
+
+      <section class="case-section" aria-labelledby="toolkit-title">
+        <p class="eyebrow">The toolkit</p>
+        <h2 id="toolkit-title">Three parts, one bead logic</h2>
+        <div class="case-split">
+          <ol class="motion-steps is-stacked">
+            <li><h3>Printed fuse beads</h3><p>Small, uniform, and quick to batch-print in nearly any filament. We printed six thermoplastic types across eleven filaments. Beads can be sorted, stored, fused with an iron, and pulled apart again, so experiments accumulate instead of being thrown away.</p></li>
+            <li><h3>The Beadle design tool</h3><p>A web-based CAD tool that keeps the pegboard’s bead-by-bead logic. Square, circular, and hexagonal grids, bead thickness, and digital fusing map directly onto physical behavior. Each color exports as its own printable file.</p></li>
+            <li><h3>Materiads</h3><p>Sets of intentionally partial material probes, meant to be read against one another rather than alone. The name comes by analogy to <em>dyad</em>: meaning comes from contrast and comparison.</p></li>
+          </ol>
+          <figure class="case-figure">
             <img src="assets/beadle/beads-photo.jpg" width="2000" height="1497" loading="lazy" alt="A fused-bead piece on a wooden table: a white border around tan, translucent blue, and black sections. Loose 3D-printed beads in black, blue, red, purple, white, and tan are scattered around it, some stacked on a small metal magnet.">
-            <figcaption><span class="figure-label">Fig. 2</span>3D-printed fuse beads in different thermoplastics, scattered around a fused multi-material piece.</figcaption>
-          </figure>
-          <figure class="case-figure is-narrow">
-            <img src="assets/beadle/workflow.png" width="982" height="324" loading="lazy" alt="Five panels. A: a circular bead layout in the Beadle CAD tool. B: hands placing colored beads on a white pegboard. C: hands working with pliers beside black fused-bead blocks. D: four black fused-bead forms. E: a light-blue fused-bead board with black bead traces and raised black bead structures, wired with test clips to a microcontroller.">
-            <figcaption><span class="figure-label">Fig. 3</span>From layout to object: (A) designing a bead layout in the CAD tool, (B) placing beads on a pegboard, (C) working with fused pieces, (D) fused-bead forms, and (E) a fused-bead controller wired to a microcontroller.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="assets/beadle/Gallery.png" width="1403" height="392" loading="lazy" alt="Two photographs of black fused-bead swatches: a 3 by 5 grid of square swatches and a 2 by 6 grid of rectangular swatches, each with a different pattern of holes, some with light-blue beads.">
-            <figcaption><span class="figure-label">Fig. 4</span>A gallery of fused-bead swatches varying the pattern of beads and holes.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="assets/beadle/user-artifacts.jpg" width="2400" height="908" loading="lazy" alt="Two photographs of black fused-bead forms, labeled Task One: Beadle and Standalone Fuse Beads, and Task Two: Introduction of Materiads. Notes on the first read: physical sketching; thick beads will be more responsive; bead height doesn't matter. Notes on the second read: holes increase compressibility; thin beads squish better; experimenting with multi-material fusion.">
-            <figcaption><span class="figure-label">Fig. 5</span>Artifacts from two tasks, (1) Beadle and standalone fuse beads and (2) the introduction of Materiads, annotated with observations such as holes increasing compressibility and thin beads squishing better.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="assets/beadle/3DAssembly.png" width="2193" height="579" loading="lazy" alt="Three panels. A: light-blue fused-bead panels with beads marked for removal. B: yellow, pink, and blue panels joined at a corner with finger joints. C: a cube assembled from colored fused-bead panels.">
-            <figcaption><span class="figure-label">Fig. 6</span>From flat to 3D: (A) marking beads for removal, (B) intuiting finger joints, and (C) a 3D assembly.</figcaption>
-          </figure>
-          <figure class="case-figure is-narrow">
-            <img src="assets/beadle/game-controller.png" width="803" height="533" loading="lazy" alt="Four panels. A: a light-blue fused-bead board with black conductive traces, wired with red and blue test clips to a microcontroller. B: a side-scrolling game with a score of 12, blocks, and spikes on green ground. C: a finger pressing a black bead block, labeled Jump. D: a finger pressing a black bead arch, labeled Duck.">
-            <figcaption><span class="figure-label">Fig. 7</span>A fused-bead game controller: (A) conductive bead traces wired to a microcontroller, (B) the game it plays, and pressing bead structures to (C) jump and (D) duck.</figcaption>
+            <figcaption><span class="figure-label">Fig. 2</span>Printed fuse beads in several thermoplastics around a fused multi-material piece.</figcaption>
           </figure>
         </div>
+        <figure class="case-figure">
+          <img src="assets/beadle/3DAssembly.png" width="2193" height="579" loading="lazy" alt="Three panels. A: light-blue fused-bead panels with beads marked for removal. B: yellow, pink, and blue panels joined at a corner with finger joints. C: a cube assembled from colored fused-bead panels.">
+          <figcaption><span class="figure-label">Fig. 3</span>Moving between physical and digital: (A) a bead net of cube faces with finger joints marked for removal, (B) the net recreated in Beadle, digitally fused, and printed, and (C) the faces press-fit into a cube.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/beadle/Gallery.png" width="1403" height="392" loading="lazy" alt="Two photographs of black fused-bead swatches: a 3 by 5 grid of square swatches and a 2 by 6 grid of rectangular swatches, each with a different pattern of holes, some with light-blue beads.">
+          <figcaption><span class="figure-label">Fig. 4</span>The study’s materiads in conductive TPU: 15 button variations and 12 lever variations, varying wall thickness, internal geometry, and rigid PLA inserts.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section" aria-labelledby="study-title">
+        <p class="eyebrow">The study</p>
+        <h2 id="study-title">Designing game controls in an unfamiliar material</h2>
+        <div class="case-split">
+          <div class="case-split-copy">
+            <p>Eleven participants, ranging from regular 3D-printer users to people who had never used one, each spent about an hour designing an input module for a game controller in conductive TPU, a material none of them had used before.</p>
+            <p>Each person designed either a button, which senses compression, or a lever, which senses bending. They did two 20-minute tasks: first with only Beadle and loose beads, then again with the materiad gallery on the table. Each module plugged into a controller driving an endless-runner game, so every idea could be tested by playing.</p>
+          </div>
+          <figure class="case-figure">
+            <img src="assets/beadle/game-controller.png" width="803" height="533" loading="lazy" alt="Four panels. A: a light-blue fused-bead board with black conductive traces, wired with red and blue test clips to a microcontroller. B: a side-scrolling game with a score of 12, blocks, and spikes on green ground. C: a finger pressing a black bead block, labeled Jump. D: a finger pressing a black bead arch, labeled Duck.">
+            <figcaption><span class="figure-label">Fig. 5</span>The study rig: (A) a fused-bead controller wired to a microcontroller, (B) the endless-runner game, (C) a button pressed to jump, and (D) a lever bent to duck.</figcaption>
+          </figure>
+        </div>
+        <figure class="case-figure">
+          <img src="assets/beadle/user-artifacts.jpg" width="2400" height="908" loading="lazy" alt="Two photographs of black fused-bead forms, labeled Task One: Beadle and Standalone Fuse Beads, and Task Two: Introduction of Materiads. Notes on the first read: physical sketching; thick beads will be more responsive; bead height doesn't matter. Notes on the second read: holes increase compressibility; thin beads squish better; experimenting with multi-material fusion.">
+          <figcaption><span class="figure-label">Fig. 6</span>What participants made. Left: modules from the first task. Right: modules made with the materiad gallery, showing a wider range of geometry and structure.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section" aria-labelledby="emerged-title">
+        <p class="eyebrow">What emerged</p>
+        <h2 id="emerged-title">Materiads changed how people reasoned</h2>
+        <ol class="motion-steps">
+          <li><h3>Creative catalysts</h3><p>Seven participants handled the gallery, tested variants in the game, and picked a standout to build from, then blended features from several into designs that didn’t exist yet.</p><blockquote class="study-quote">“I think this one is too squishy and this one is too firm. So I need something in between.”</blockquote></li>
+          <li><h3>Creative rivals</h3><p>Four participants first read the materiads as finished answers and worried about copying. They still drew on them, which shows how much the framing of a reference shapes how it gets used.</p><blockquote class="study-quote">“I can’t see myself using them, but then… it did help me change my thinking.”</blockquote></li>
+          <li><h3>A lens on material behavior</h3><p>The gallery surfaced wrong assumptions, such as the idea that thicker is always better or that orientation doesn’t matter. People revised them through comparison instead of stalling.</p><blockquote class="study-quote">“When the beads were thinner, they were easier to press down and more responsive in the game.”</blockquote></li>
+          <li><h3>Two ways into CAD</h3><p>Some participants treated Beadle as a digital sketchpad whose constraints felt like scaffolding. Others sketched first with loose beads, then translated their designs into the tool.</p><blockquote class="study-quote">“If you’d given me this versus SolidWorks when I was 10, I would’ve played with this.”</blockquote></li>
+        </ol>
+      </section>
+
+      <section class="case-section" aria-labelledby="next-title">
+        <p class="eyebrow">What comes next</p>
+        <h2 id="next-title">Galleries that keep their failures</h2>
+        <p>The materiads worked less as polished exemplars and more as provocations, and the moments of friction and failure were often the most generative. This suggests creativity support tools could benefit from preserving provisional and failed artifacts instead of curating only finished ones.</p>
+        <p>The approach suits mechanical and electrical behavior better than properties that unfold over time, such as how a thermoplastic degrades. The planar bead grid also limits fully 3D forms. Future directions include exposing bead structures to agents like UV light, water, or enzymes and recording the results over time, as well as exploring volumetric media such as hydrogel beads.</p>
       </section>
     </article>
     <aside class="related-work" aria-label="Related software project"><p class="eyebrow">From research to software</p><p>For the associated tool’s development story, visit <a href="projects/beadle-cad.html">Beadle CAD Tool</a>.</p></aside>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A web tool for converting SVG designs into STL models using Paper.js and the OpenSCAD API.">
   <title>SVG-to-STL Conversion Tool — Mariah Gardner</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,40 +17,35 @@
   <main id="main" class="wrapper">
     <article aria-labelledby="project-title">
       <header class="case-intro">
-        <p class="eyebrow">04 / Software / Digital fabrication · 2024</p>
+        <p class="eyebrow">Research / Software / Digital fabrication · 2024</p>
         <h1 id="project-title">SVG-to-STL Conversion Tool</h1>
         
         <p>A web tool for converting SVG designs into STL models using Paper.js and the OpenSCAD API.</p>
       </header>
-      <!-- Project facts supplied by Mariah. Bracketed prompts mark information still to add. -->
-      <dl class="case-metadata">
-      <dt>Program</dt><dd>NSF REU Site, The Hybrid Atelier</dd>
-      <dt>My contributions</dt><dd>Web tool development using Paper.js and the OpenSCAD API; CAD training and FDM printer maintenance in the research lab.</dd>
+<dl class="case-metadata">
+        <dt>Program</dt><dd>NSF REU Site, The Hybrid Atelier, UT Arlington</dd>
+        <dt>Year</dt><dd>Summer 2024</dd>
+        <dt>My contributions</dt><dd>Web tool development using Paper.js and the OpenSCAD API; CAD training and FDM printer maintenance in the research lab.</dd>
       </dl>
-      <div class="case-section">
-        <p class="eyebrow">A research story in progress</p>
-        <p class="case-status">Bracketed notes mark content still to add. Photographs and research artifacts will follow.</p>
-        <div class="case-fields">
-      <section aria-labelledby="question-title">
-        <h2 id="question-title">The question</h2>
-        <p>[To add: the intended users, conversion workflow, and need that motivated the tool.]</p>
+
+      <section class="case-section" aria-labelledby="question-title">
+        <p class="eyebrow">The question</p>
+        <h2 id="question-title">From a flat drawing to a printable object</h2>
+        <p>Drawing in 2D is quick and familiar, but a 3D printer needs a solid model. The tool closes that gap: a design drawn as vector graphics in the browser becomes an STL file a desktop printer can slice and print, with no separate CAD package to learn.</p>
       </section>
-      <section aria-labelledby="approach-title">
-        <h2 id="approach-title">The approach</h2>
-        <p>I developed the web tool using Paper.js and the OpenSCAD API. Alongside this work, I received CAD training and maintained FDM 3D printers in a makerspace research lab.</p>
-        <p class="content-prompt">[To add: the implementation architecture, conversion steps, technical decisions, and constraints.]</p>
+
+      <section class="case-section" aria-labelledby="approach-title">
+        <p class="eyebrow">The approach</p>
+        <h2 id="approach-title">Paper.js in, OpenSCAD out</h2>
+        <p>Designs are drawn and edited as SVG on a Paper.js canvas. To export, the SVG geometry is passed to OpenSCAD, which extrudes the 2D shapes into a solid and writes the STL. Keeping the drawing in SVG means the same file also works as a 2D record of the design.</p>
+        <p>Alongside the software, I trained in CAD and maintained the FDM 3D printers in the lab’s makerspace, which kept the tool’s output grounded in what the machines could actually print.</p>
       </section>
-      <section aria-labelledby="emerged-title">
-        <h2 id="emerged-title">What emerged</h2>
-        <p>[To add: example inputs and outputs, supported features, validation, and known limitations. No performance or usability results are assumed here.]</p>
+
+      <section class="case-section" aria-labelledby="next-title">
+        <p class="eyebrow">What came next</p>
+        <h2 id="next-title">The foundation for Beadle</h2>
+        <p>This SVG-to-STL approach carried into the <a href="projects/beadle-cad.html">Beadle CAD tool</a>, which authors fuse bead designs as SVG in Paper.js and converts them to printable STL files through OpenSCAD, one file per material.</p>
       </section>
-      <section aria-labelledby="next-title">
-        <h2 id="next-title">What comes next</h2>
-        <p>[To add: technical lessons, reflections on the fabrication workflow, and directions for further development.]</p>
-      </section>
-        </div>
-        <div class="case-image">[Artifact placeholder: add an SVG input, the corresponding STL model, interface screenshots, or a fabrication photograph, with captions and credits.]</div>
-      </div>
     </article>
     <p class="case-return"><a class="text-link" href="index.html#work">← Back to selected research</a></p>
   </main>

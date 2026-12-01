@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A Chrome extension that grades the carbon footprint of products on Amazon, using U.S. EPA supply-chain emission factors. Try it in a demo store, no install needed.">
   <title>Planet Score — Mariah Gardner</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -16,7 +17,6 @@
   <main id="main" class="wrapper">
     <article aria-labelledby="project-title">
       <header class="case-intro"><p class="eyebrow">Projects / Chrome extension / Environment</p><h1 id="project-title">Planet Score</h1><p>A Chrome extension that shows the carbon footprint of products while you shop on Amazon. Every product page gets a grade from A to E and an estimate in kilograms of CO₂e, so people can weigh environmental impact alongside price.</p></header>
-      <p class="page-status">A project story in progress. Bracketed notes identify information still to add.</p>
       <nav class="project-links" aria-label="Project links"><a class="link-button primary" href="https://planetscore-demo.vercel.app/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a><a class="link-button" href="https://github.com/mxgardner/planet-score" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a class="link-button" href="https://devpost.com/software/planet-score" target="_blank" rel="noopener">Devpost <span aria-hidden="true">↗</span></a></nav>
 
       <section class="artifact-section" aria-labelledby="live-title">
@@ -29,12 +29,12 @@
       </section>
 
       <div class="case-section"><div class="case-fields">
-          <section aria-labelledby="field-1"><h2 id="field-1">Project overview</h2><p>Planet Score began as a hackathon project in November 2024. [To add: the event name and your teammates.] In 2026 I rebuilt it as version 2.0, with a new data source, tests, and a demo store anyone can try without installing it.</p></section>
+          <section aria-labelledby="field-1"><h2 id="field-1">Project overview</h2><p>Planet Score began as a hackathon project in November 2024, where it won Best Devpost. In 2026 I rebuilt it as version 2.0, with a new data source, tests, and a demo store anyone can try without installing it.</p></section>
           <section aria-labelledby="field-2"><h2 id="field-2">Problem or motivation</h2><p>When you shop online, price and reviews are front and center, but environmental impact is invisible. Planet Score puts an estimate right beside the product title, at the moment of decision, to help people think more critically about what they buy.</p></section>
           <section aria-labelledby="field-3"><h2 id="field-3">Technologies used</h2><p>A Manifest V3 Chrome extension in plain JavaScript: a content script, a service worker, and a popup. Emission factors come from the U.S. EPA's Supply Chain Greenhouse Gas Emission Factors (v1.3.0), built into the extension by a Node script. Tested with Node's built-in test runner. The demo store is static HTML, CSS, and JavaScript, deployed on Vercel.</p></section>
           <section aria-labelledby="field-4"><h2 id="field-4">How the estimate works</h2><p>Planet Score makes a spend-based estimate: price × an inflation adjustment × the emission factor for the product's industry.</p><p><strong>Classify.</strong> The product is matched to one of about 100 categories from its breadcrumb trail and title. If the title names a material, such as stainless steel or glass, the estimate uses that material's factor.</p><p><strong>Look up a factor.</strong> Each category maps to an industry code with an EPA factor in kg CO₂e per dollar.</p><p><strong>Grade.</strong> The grade reflects carbon per dollar, not the total, so a cheap but carbon-heavy item still stands out.</p><p>Everything runs in the browser. The extension makes no network requests, and corrections people make to a product's category are saved locally.</p></section>
           <section aria-labelledby="field-5"><h2 id="field-5">Building the demo</h2><p>Amazon can't be embedded in another site, and visitors to a portfolio don't have the extension installed. So I built Cartly, a store with 28 products across categories and grades. Its product pages use the same page structure the extension reads on Amazon, and sizes and colors change the price in place, as they do there.</p><p>The demo doesn't imitate the extension. It loads the extension's own background, content, and popup code unchanged, with a small stand-in for Chrome's extension APIs. The toolbar at the top plays the part of the browser's toolbar.</p></section>
-          <section aria-labelledby="field-6"><h2 id="field-6">My contributions</h2><p>[To add: your role on the original hackathon team.] I rebuilt version 2.0 and the demo store.</p></section>
+          <section aria-labelledby="field-6"><h2 id="field-6">My contributions</h2><p>I worked on the original hackathon version, then rebuilt version 2.0 on my own: the new EPA data pipeline, the category classifier, the tests, and the Cartly demo store.</p></section>
           <section aria-labelledby="field-7"><h2 id="field-7">Challenges and lessons learned</h2><p><strong>Choose data that fits the problem.</strong> The hackathon version used EXIOBASE factors, in euros, generated through openLCA. Version 2.0 switched to the EPA dataset because it's published per U.S. industry in dollars, which matches Amazon prices directly and can be rebuilt with one script.</p><p><strong>Be honest about uncertainty.</strong> The estimates are industry averages. They cover emissions up to the point of sale, not shipping, use, or disposal, and they can't tell one brand from another. The extension says so, and frames its numbers as a way to compare categories and orders of magnitude, not near-identical products.</p></section>
       </div></div>
     </article>
