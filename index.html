@@ -1,279 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head><title>mariah-gardner.com</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="assets/images/favicon.png" type="image/png">
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HCI research, software projects, and creative practice by Mariah Gardner.">
+  <title>Mariah Gardner — Research, design & curious things</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrapper">
+    <a class="wordmark" href="index.html" aria-label="Mariah Gardner, home"><span aria-hidden="true">✳</span> Mariah Gardner</a>
+    <nav aria-label="Main navigation"><a href="index.html#work">Research</a><a href="index.html#projects">Projects</a><a href="index.html#creative">Creative Practice</a><a href="about.html">About</a></nav>
+  </header>
 
-    <!-- Navigation placeholder -->
-    <div id="nav-placeholder"><!-- Left Sidebar Navigation -->
-    <div class="side-nav">
-        <div class="logo padding-32"><a href="index.html" <b="">mariah-gardner.com</a>
-        </div>
-          <a href="index.html#home" class="bar-item button">Home</a>
-          <a href="index.html#about" class="bar-item button">About</a>
-          <a href="index.html#projects" class="bar-item button">Projects</a>
-          <a href="index.html#contact" class="bar-item button">Contact</a>
-      </div></div>
-    
-    <!-- Include the navigation -->
-    <script src="js/nav.js"></script>
-    
-    <!-- Main Content -->
-    <div class="main-content">
-      <!-- Header 
-      <header class="display-container content wide" style="max-width:2400px;" id="home">
-        <img class="image" src="assets/images/header.jpg" alt="header" width="100%">
-        <div class="display-middle margin-top center">
-          <h1 class="xxlarge text-white"><span class="opacity-min"><img src="assets/images/logo.png" style="width:50%"></span> <span class="hide-small text-light-grey"></span></h1>
-        </div>
-      </header> -->
-    
-      <div class="content-container">
-    
-      <!-- About Section -->
-      <div class="container padding-32" id="about">
-        <h3 class="border-bottom border-light-grey padding-16">About</h3>
-        <div class="main-copy">
-      
-     <p>I’m a Computer Science sophomore at the University of Texas at Arlington, an institution <a href="https://www.uta.edu/news/news-releases/2023/09/11/uta-recognized-by-insight-into-diversity" target="_blank">
-        celebrated for its diversity</a> and proud status as an <a href="https://www.uta.edu/news/news-releases/2021/12/17/uta-renamed-to-carnegie-r1-category" target="_blank">
-        R1 research institution.</a> Prior to this, I earned a BFA in Filmmaking from <a href="https://www.leedsbeckett.ac.uk/" target="_blank">
-        Leeds Beckett Unitversity</a>, where I developed a deep appreciation for storytelling and creative expression. Now, my academic journey 
-        is fueled by a passion for research, particularly in the field of Human-Computer Interaction (HCI). After graduation, I plan to pursue a 
-        PhD in HCI, focusing on innovative ways to bridge technology and creativity.</p>
-    
+  <main id="main">
+    <!-- INTRODUCTION -->
+    <section class="hero wrapper" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="small-star" aria-hidden="true">✦</span> A personal field notebook</p>
+        <h1 id="intro-title">Curiosity through research.<br><em>Possibility through computing.</em></h1>
+        <p class="role">Mariah Gardner <span aria-hidden="true">/</span> HCI Researcher &amp; Creative Technologist</p>
+        <p class="intro">Before I learned to write code, I learned to tell stories. Both have become ways of exploring what it means to be human. Through research, technology, and creative practice, I’m interested in the stories we give form to and the possibilities we bring into being.</p>
+        <a class="text-link" href="#work">Explore selected research <span aria-hidden="true">↘</span></a>
       </div>
-    </div>
-    
-    <div class="container padding-32" id="news">
-        <h3 class="border-bottom border-light-grey padding-16">News</h3>
-        <div class="main-copy">
-      <p>Nov 2024: I just won <a href="https://devpost.com/software/planet-score" target="_blank">best devpost</a> at the second largest hackathon in the country!</p>
-      <p>Oct 2024: Attended SWE 2024 as a part of a student cohort from UTA. Delighted to meet new friends and learn new things!</p>
-      </div>
-    </div>
-    
-    
-    <!-- Project Section -->
-    <div class="container padding-32" id="projects">
-      <h3 class="border-bottom border-light-grey padding-16">Projects</h3>
-    
-      <div class="row-padding">
-    
-        <div class="col l4 m6">
-          <div class="display-container">
-              <a href="https://drive.google.com/file/d/11XAXWlFk54KKy4asaxZbjIebSj7KNndM/view?usp=sharing" target="_blank" style="display: block;">
-                <div class="image-wrapper">
-                  <img src="assets/images/Fuseblocks.png" class="square-image">
-                </div>
-                  <div><b>Fuseblocks: Enabling Expressive Multimaterial Modeling through Modular CAD-CAM Fuse Bead Prototyping
-                  </b></div>
-                  <div>Mariah Gardner, Nasir Rakib, Cesar Torres</div>
-              </a>
-              <small>A manuscript completed for a 2024 NSF REU, with the project currently being revised for submission to TEI '26. </small>
+      <figure class="hero-art">
+        <img src="assets/icons/botanical.svg" width="400" height="440" alt="" fetchpriority="high">
+        <figcaption>A little room for things to grow.</figcaption>
+      </figure>
+    </section>
 
-              <!-- Icons -->
-              <div class="icon-container">
-                <div class="icon-block">
-                  <img src="assets/icons/React.png" alt="React" class="icon">
-                  <div class="tooltip">React</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/FDM.png" alt="FDM" class="icon">
-                  <div class="tooltip">FDM</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/Paper.js.png" alt="FDM" class="icon">
-                  <div class="tooltip">Paper.js</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/openSCAD.png" alt="FDM" class="icon">
-                  <div class="tooltip">openSCAD</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/Unity.png" alt="FDM" class="icon">
-                  <div class="tooltip">Unity</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/Node.js.png" alt="FDM" class="icon">
-                  <div class="tooltip">Node.js</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/LaTex.png" alt="FDM" class="icon">
-                  <div class="tooltip">LaTex</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/Figma.png" alt="FDM" class="icon">
-                  <div class="tooltip">Figma</div>
-                </div>
-              </div>
-          </div>
-      </div>
-    
-      <div class="col l4 m6">
-        <div class="display-container">
-            <a href="https://alluring-mambo-972.notion.site/18f904b24ec18196ac2ffd4950463015?v=18f904b24ec181f49434000ce6c14410" target="_blank" style="display: block;">
-              <div class="image-wrapper">
-                <img src="assets/images/acm.jpg" class="square-image">
-              </div>
-                <div><b>Director of Research for ACM UTA</b></div>
-                <div>Mariah Gardner, Rohita Konjeti</div>
-            </a>
-            <small>We are relaunching the research division of our <a href="https://acmuta.com/" target="_blank">ACM student chapter</a> with an emphasis on mentoring students and guiding them into research. </small>
-
-            <!-- Icons -->
-            <div class="icon-container">
-              <div class="icon-block">
-                <img src="assets/icons/Notion.png" alt="Notion" class="icon">
-                <div class="tooltip">Notion</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Figma.png" alt="Figma" class="icon">
-                <div class="tooltip">Figma</div>
-              </div>
+    <!-- SELECTED WORK: each card is a collage of crops from project figures. -->
+    <section class="work wrapper section-space" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title"><span class="section-number">01 /</span> Research</h2></div>
+      <div class="project-grid">
+        <article class="project">
+          <a class="project-image visual-research" href="case-study.html" aria-label="Read Beadle case study">
+            <div class="photo-collage" aria-hidden="true">
+              <span class="collage-label">BEADLE / MATERIAL NOTES</span>
+              <span class="print print-back"><img src="assets/beadle/thumb-cube.jpg" width="520" height="410" alt="" loading="lazy"></span>
+              <span class="print print-front"><span class="tape"></span><img src="assets/beadle/thumb-controller.jpg" width="760" height="513" alt="" loading="lazy"><span class="print-caption">Thinking through materials.</span></span>
             </div>
-
-        </div>
-      </div>
-    
-      <div class="col l4 m6">
-        <div class="display-container">
-            <a href="https://youtu.be/byfGf6kUgbk" target="_blank" style="display: block;">
-              <div class="image-wrapper">
-                <img src="assets/images/PH.png" class="square-image">
-              </div>
-                <div><b>Permanent Halloween</b></div>
-                <div>Mariah Gardner, Ray Baker, Tom Foden</div>
-            </a>
-            <small>A short film completed as our graduation project, for which I created the shoot schedule, managed the budget, and led the team. </small>
-
-            <!-- Icons -->
-            <div class="icon-container">
-              <div class="icon-block">
-                <img src="assets/icons/MM.png" alt="MM" class="icon" data-tooltip="Movie Magic">
-                <div class="tooltip">Movie Magic</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Excel.png" alt="Excel" class="icon" data-tooltip="Excel Budget">
-                <div class="tooltip">Excel</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Film.png" alt="Film" class="icon" data-tooltip="Film">
-                <div class="tooltip">16mm Film</div>
-              </div>
+            <span class="image-label">01 · From the paper</span><span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>ACM C&amp;C</span><span>2026</span></div>
+          <h3><a href="case-study.html">Beadle <span aria-hidden="true">↗</span></a></h3>
+          <p>Exploring, perceiving, and redesigning thermoplastic materials using fuse beads.</p>
+          <p class="project-recognition">Best Paper Honorable Mention</p>
+        </article>
+        <article class="project">
+          <a class="project-image visual-design" href="case-by-case.html" aria-label="Read Case by Case case study">
+            <div class="photo-collage case-collage" aria-hidden="true">
+              <span class="collage-label">CASE BY CASE / DOCUMENTATION</span>
+              <span class="print print-back"><img src="assets/casebycase/thumb-speculation.jpg" width="560" height="500" alt="" loading="lazy"><span class="print-caption"><em>Speculate.</em></span></span>
+              <span class="print print-front"><span class="tape"></span><img src="assets/casebycase/thumb-documentation.jpg" width="700" height="492" alt="" loading="lazy"><span class="print-caption">Document.</span></span>
             </div>
+            <span class="image-label">02 · From the paper</span><span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>ACM C&amp;C</span><span>2026</span></div>
+          <h3><a href="case-by-case.html">Case by Case <span aria-hidden="true">↗</span></a></h3>
+          <p>Generative AI as a tool for documentation and speculation across material practices.</p>
+        </article>
+        <article class="project">
+          <a class="project-image visual-experiment" href="computational-ceramics.html" aria-label="Read Computational Ceramics case study">
+            <div class="photo-collage clay-collage" aria-hidden="true">
+              <span class="collage-label">CLAY / COMPUTING / MAKING</span>
+              <span class="print print-back"><img src="assets/ceramics/thumb-marble-b.jpg" width="470" height="470" alt="" loading="lazy"></span>
+              <span class="print print-front"><span class="tape"></span><img src="assets/ceramics/thumb-marble-a.jpg" width="460" height="460" alt="" loading="lazy"><span class="print-caption">Reading the slip.</span></span>
+            </div>
+            <span class="image-label">03 · Marbled slip</span><span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>UR2PhD REU</span><span>2025</span></div>
+          <h3><a href="computational-ceramics.html">Computational Ceramics <span aria-hidden="true">↗</span></a></h3>
+          <p>Ceramic prototyping, rheology sensing, and translating machine-learning findings into design guidance for ceramic artists.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS: abstract graphic placeholders, not interface screenshots. -->
+    <section class="portfolio-section wrapper section-space" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title"><span class="section-number">02 /</span> Projects</h2></div>
+      <div class="project-grid software-grid">
+        <article class="project">
+          <a class="project-image software-visual" href="projects/beadle-cad.html" aria-label="Explore Beadle CAD Tool">
+            <div class="screen-shot"><img src="assets/beadle/thumb-cad.jpg" width="1200" height="723" loading="lazy" alt="The Beadle CAD interface: a tools panel beside a 5 by 5 pegboard with beads placed around its border."></div>
+            <span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>Software / Creative fabrication</span></div>
+          <h3><a href="projects/beadle-cad.html">Beadle CAD Tool <span aria-hidden="true">↗</span></a></h3>
+          <p>A CAD tool associated with my Beadle research, connecting software development and creative fabrication.</p>
+        </article>
+        <article class="project">
+          <a class="project-image software-visual planet-visual" href="projects/planet-score.html" aria-label="Explore Planet Score">
+            <div class="technical-sketch" aria-hidden="true"><span class="sketch-label">PLANET SCORE / BROWSING &amp; IMPACT</span><span class="planet-form"></span><span class="sketch-caption">A more considered purchase.</span></div>
+            <span class="image-label">Conceptual placeholder</span><span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>Chrome extension / Environment</span></div>
+          <h3><a href="projects/planet-score.html">Planet Score <span aria-hidden="true">↗</span></a></h3>
+          <p>A Chrome extension connecting online product browsing with information about carbon impact.</p>
+        </article>
+        <article class="project">
+          <a class="project-image software-visual pinky-visual" href="projects/pinky-promise.html" aria-label="Explore Pinky Promise">
+            <div class="screen-shot"><img src="assets/pinky-promise/thumb-home.jpg" width="1200" height="675" loading="lazy" alt="The Pinky Promise home screen on a phone, beside the line: Check the caller. Practice the call. See your progress."></div>
+            <span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>HackUTD 2026 / 2nd place, T-Mobile track</span></div>
+          <h3><a href="projects/pinky-promise.html">Pinky Promise <span aria-hidden="true">↗</span></a></h3>
+          <p>A call safety app where people practice live AI scam calls, grounded in real FTC robocall transcripts, and get a debrief scored by fixed safety rules.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CREATIVE PRACTICE: replace the graphic studies with authentic work as it is added. -->
+    <section class="creative-section section-space" id="creative" aria-labelledby="creative-title">
+      <div class="wrapper">
+        <div class="section-heading"><h2 id="creative-title"><span class="section-number">03 /</span> Creative Practice</h2></div>
+        <div class="creative-grid">
+          <article class="creative-card">
+            <a class="creative-image film-visual" href="creative/filmmaking.html" aria-label="Explore Filmmaking"><div class="film-composition" aria-hidden="true"><span>LIGHT / FRAME / STORY</span><i></i><i></i></div><span class="image-label">Film still placeholder</span><span class="image-arrow" aria-hidden="true">↗</span></a>
+            <h3><a href="creative/filmmaking.html">Filmmaking ↗</a></h3><p>Visual storytelling, moving images, and creative process.</p>
+          </article>
+          <article class="creative-card">
+            <a class="creative-image form-visual" href="creative/3d-design.html" aria-label="Explore 3D Design"><div class="form-composition" aria-hidden="true"><i></i><i></i><i></i></div><span class="image-label">Rendering placeholder</span><span class="image-arrow" aria-hidden="true">↗</span></a>
+            <h3><a href="creative/3d-design.html">3D Design ↗</a></h3><p>Models, prototypes, and explorations in form.</p>
+          </article>
+          <article class="creative-card">
+            <a class="creative-image clay-visual" href="creative/ceramics.html" aria-label="Explore Ceramics"><div class="clay-composition" aria-hidden="true"><i></i><i></i><i></i></div><span class="image-label">Studio image placeholder</span><span class="image-arrow" aria-hidden="true">↗</span></a>
+            <h3><a href="creative/ceramics.html">Ceramics ↗</a></h3><p>Pieces, process, and reflections on making.</p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="col l4 m6">
-        <div class="display-container">
-        <div class="display-topleft black padding">Best Devpost</div>
-            <a href="https://devpost.com/software/planet-score"target="_blank" style="display: block;">
-              <div class="image-wrapper">
-                <img src="assets/images/PlanetScore.png" class="square-image">
-              </div>
-                <div><b>Planet Score</b></div>
-                <div>Mariah Gardner</div>
-            </a>
-            <small>A Google Chrome extension that computes the carbon footprint of products while users shop. </small>
-
-            <!-- Icons -->
-            <div class="icon-container">
-              <div class="icon-block">
-                <img src="assets/icons/Chrome.png" alt="Chrome" class="icon">
-                <div class="tooltip">Chrome Extension</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/LCA.png" alt="LCA" class="icon">
-                <div class="tooltip">Life Cycle Assessment</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Python.png" alt="Python" class="icon">
-                <div class="tooltip">Python</div>
-              </div>
-            </div>  
-        </div>
-      </div>
-        
-      <div class="col l4 m6">
-        <div class="display-container">
-            <a href="https://devpost.com/software/panicbuddy" target="_blank" style="display: block;">
-              <div class="image-wrapper">
-                <img src="assets/images/panicbuddy.png" class="square-image">
-              </div>
-                <div><b>Panic Buddy</b></div>
-                <div>Mariah Gardner, Rohita Konjeti, Ashwin Indurti, Samanza Ahmed</div>
-            </a>
-            <small>An ios app that alerts loved ones in the event of a user's panic attack. </small>
-
-            <!-- Icons -->
-            <div class="icon-container">
-              <div class="icon-block">
-                <img src="assets/icons/Swift.png" alt="Swift" class="icon">
-                <div class="tooltip">Swift</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Ngork.png" alt="Ngork" class="icon">
-                <div class="tooltip">Ngork</div>
-              </div>
-              <div class="icon-block">
-                <img src="assets/icons/Ardunio.png" alt="Ardunio" class="icon">
-                <div class="tooltip">Arduino</div>
-              </div>
-            </div>  
-        </div>
-      </div>
-
-      <div class="col l4 m6">
-        <div class="display-container">
-            <a href="https://well-logged.vercel.app/" target="_blank" style="display: block;">
-              <div class="image-wrapper">
-                <img src="assets/images/well-logged.png" alt="well-logged" class="square-image">
-              </div>
-                  <div><b>Well-Logged!</b></div>
-                  <div>Mariah Gardner, Matheos Giakoumi, Gabriel Ojo, Manav Patel, Leena Abdulqader</div>
-              </a>
-              <div>
-              <small>A React app that interfaces with a Python application via FastAPI to generate well log visuals using Matplotlib. </small>
-              
-              <!-- Icons -->
-              <div class="icon-container">
-                <div class="icon-block">
-                  <img src="assets/icons/React.png" alt="React" class="icon">
-                  <div class="tooltip">React</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/FastAPI.png" alt="FastAPI" class="icon">
-                  <div class="tooltip">FastAPI</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/Python.png" alt="Python" class="icon">
-                  <div class="tooltip">Python</div>
-                </div>
-                <div class="icon-block">
-                  <img src="assets/icons/MatLib.png" alt="Matplotlib" class="icon">
-                  <div class="tooltip">Matplotlib</div>
-                </div>
-              </div>
-              </div>
-          </div>
-      </div>
-    </div>
-
-  </div>
-    
-    <!-- Contact Section -->
-    
-    <div class="container padding-32" id="contact">
-      <h3 class="border-bottom border-light-grey padding-16">Contact</h3>
-      <div class="main-copy">
-    <p>mxg6678 [at] mavs.uta.edu</p>
-    </div>
-    </div>
-
-    <!-- Footer -->
+  </main>
+  <footer class="site-footer wrapper"><p>© 2026 Mariah Gardner</p><p><a href="about.html">About Mariah</a></p><a href="#main">Back to top ↑</a></footer>
+</body>
 </html>
