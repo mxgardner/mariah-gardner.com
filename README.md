@@ -8,7 +8,7 @@ The homepage has an introduction followed by three collections:
 
 1. **Research** (`#work`): Beadle, Case by Case, Computational Ceramics, and a quieter Studio-Based Workshop Study entry.
 2. **Projects** (`#projects`): exactly three software cards—Beadle CAD Tool, Planet Score, and Hackathon Project.
-3. **Creative Practice** (`#creative`): Filmmaking, 3D Design, and Ceramics.
+3. **Creative Practice** (`#creative`): Filmmaking, Creative Writing, and Ceramics.
 
 The shared navigation is Research / Projects / Creative Practice / About. `about.html` contains the biography, education, student leadership, links to publication details, and contact placeholders. There are no separate homepage leadership, publication, About, or contact sections. The `work` anchor is retained for existing research links.
 
@@ -17,9 +17,9 @@ The shared navigation is Research / Projects / Creative Practice / About. `about
 - `case-study.html`: Beadle research, publication metadata, DOI, and award.
 - `case-by-case.html`: Case by Case research, publication metadata, and DOI.
 - `computational-ceramics.html`: Computational Ceramics research.
-- `svg-to-stl.html`: earlier digital fabrication work, linked from About and 3D Design.
-- `projects/beadle-cad.html`, `projects/planet-score.html`, `projects/pinky-promise.html`: separate software project pages.
-- `creative/filmmaking.html`, `creative/3d-design.html`, `creative/ceramics.html`: creative collections with styled image and content placeholders.
+- `svg-to-stl.html`: earlier digital fabrication work, linked from About.
+- `projects/beadle-cad.html`, `projects/planet-score.html`, `projects/pinky-promise.html`, `projects/gwc-website.html`, `projects/quantum-chess.html`, `projects/hsnt-senior-design.html`: separate software project pages.
+- `creative/filmmaking.html`, `creative/creative-writing.html`, `creative/ceramics.html`: creative collections with styled image and content placeholders.
 
 Related-work links continue to connect the Beadle paper and CAD tool, computational ceramics and studio ceramics, and 3D practice and fabrication software. Existing case-study filenames, narrative headings, and DOI links remain unchanged.
 
