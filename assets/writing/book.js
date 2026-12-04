@@ -155,7 +155,7 @@
 
   function endPage() {
     const { page, body } = makePage('end');
-    body.innerHTML = '<p class="end-mark">✳</p><p class="end-note">Thank you for reading.</p>';
+    body.innerHTML = '<p class="end-note">Thank you for reading.</p>';
     return { el: page, label: 'The end' };
   }
 

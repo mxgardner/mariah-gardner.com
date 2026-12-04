@@ -11,197 +11,151 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrapper">
-    <a class="wordmark" href="index.html" aria-label="Mariah Gardner, home"><span aria-hidden="true">✳</span> Mariah Gardner</a>
+    <a class="wordmark" href="index.html" aria-label="Mariah Gardner, home">Mariah Gardner</a>
     <nav aria-label="Main navigation"><a href="index.html#work">Research</a><a href="index.html#projects">Projects</a><a href="index.html#creative">Creative Practice</a><a href="about.html">About</a></nav>
   </header>
 
-  <main id="main">
-    <!-- INTRODUCTION -->
-    <section class="hero wrapper" aria-labelledby="intro-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="small-star" aria-hidden="true">✦</span> A personal field notebook</p>
-        <h1 id="intro-title">Curiosity through research.<br><em>Possibility through computing.</em></h1>
-        <p class="role">Mariah Gardner <span aria-hidden="true">/</span> HCI Researcher &amp; Creative Technologist</p>
-        <p class="intro">Before I learned to write code, I learned to tell stories. Both have become ways of exploring what it means to be human. Through research, technology, and creative practice, I’m interested in the stories we give form to and the possibilities we bring into being.</p>
-        <a class="text-link" href="#work">Explore selected research <span aria-hidden="true">↘</span></a>
-      </div>
-      <figure class="hero-art">
-        <img src="assets/icons/botanical.svg" width="400" height="440" alt="" fetchpriority="high">
-        <figcaption>A little room for things to grow.</figcaption>
-      </figure>
-    </section>
-
-    <!-- SELECTED WORK: each card is a collage of crops from project figures. -->
-    <section class="work wrapper section-space" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><h2 id="work-title"><span class="section-number">01 /</span> Research</h2></div>
-      <div class="project-grid">
-        <article class="project">
-          <a class="project-image visual-research" href="case-study.html" aria-label="Read Beadle case study">
-            <div class="photo-collage" aria-hidden="true">
-              <span class="collage-label">BEADLE / MATERIAL NOTES</span>
-              <span class="print print-back"><img src="assets/beadle/thumb-cube.jpg" width="520" height="410" alt="" loading="lazy"></span>
-              <span class="print print-front"><span class="tape"></span><img src="assets/beadle/thumb-controller.jpg" width="760" height="513" alt="" loading="lazy"><span class="print-caption">Thinking through materials.</span></span>
-            </div>
-            <span class="award-badge" title="Best Paper Honorable Mention"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5H4.8a2.6 2.6 0 0 0 2.9 4.6M17 5h2.2a2.6 2.6 0 0 1-2.9 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.8 3.2h10.4V8a5.2 5.2 0 0 1-10.4 0z" fill="currentColor"/><path d="M12 5.2l.8 1.6 1.7.2-1.3 1.2.4 1.7-1.6-.9-1.6.9.4-1.7-1.3-1.2 1.7-.2z" fill="var(--oxblood)"/><path d="M11 13h2v3.2h-2z" fill="currentColor"/><rect x="8" y="16.6" width="8" height="3.2" rx="1" fill="currentColor"/></svg></span>
-            <span class="image-label">01 · From the paper</span>
-          </a>
-          <div class="project-meta"><span>ACM C&amp;C</span><span>2026</span></div>
-          <h3><a href="case-study.html">Beadle <span aria-hidden="true">↗</span></a></h3>
-          <p>Exploring, perceiving, and redesigning thermoplastic materials using fuse beads.</p>
-          <p class="project-recognition">Best Paper Honorable Mention</p>
-        </article>
-        <article class="project">
-          <a class="project-image visual-design" href="case-by-case.html" aria-label="Read Case by Case case study">
-            <div class="photo-collage case-collage" aria-hidden="true">
-              <span class="collage-label">CASE BY CASE / DOCUMENTATION</span>
-              <span class="print print-back"><img src="assets/casebycase/thumb-speculation.jpg" width="560" height="500" alt="" loading="lazy"><span class="print-caption"><em>Speculate.</em></span></span>
-              <span class="print print-front"><span class="tape"></span><img src="assets/casebycase/thumb-documentation.jpg" width="700" height="492" alt="" loading="lazy"><span class="print-caption">Document.</span></span>
-            </div>
-            <span class="image-label">02 · From the paper</span>
-          </a>
-          <div class="project-meta"><span>ACM C&amp;C</span><span>2026</span></div>
-          <h3><a href="case-by-case.html">Case by Case <span aria-hidden="true">↗</span></a></h3>
-          <p>Generative AI as a tool for documentation and speculation across material practices.</p>
-        </article>
-        <article class="project">
-          <a class="project-image visual-experiment" href="computational-ceramics.html" aria-label="Read Computational Ceramics case study">
-            <div class="photo-collage clay-collage" aria-hidden="true">
-              <span class="collage-label">CLAY / COMPUTING / MAKING</span>
-              <span class="print print-back"><img src="assets/ceramics/thumb-marble-b.jpg" width="470" height="470" alt="" loading="lazy"></span>
-              <span class="print print-front"><span class="tape"></span><img src="assets/ceramics/thumb-marble-a.jpg" width="460" height="460" alt="" loading="lazy"><span class="print-caption">Reading the slip.</span></span>
-            </div>
-            <span class="image-label">03 · Marbled slip</span>
-          </a>
-          <div class="project-meta"><span>UR2PhD REU</span><span>2025</span></div>
-          <h3><a href="computational-ceramics.html">Computational Ceramics <span aria-hidden="true">↗</span></a></h3>
-          <p>Ceramic prototyping, rheology sensing, and translating machine-learning findings into design guidance for ceramic artists.</p>
-        </article>
+  <main id="main" class="wrapper">
+    <!-- INTRODUCTION: an identity block, like the top of an academic homepage -->
+    <section class="identity" aria-labelledby="intro-title">
+      <img class="identity-art" src="assets/portrait.jpg" width="600" height="600" alt="Portrait of Mariah Gardner" fetchpriority="high">
+      <div class="identity-copy">
+        <h1 id="intro-title">Mariah Gardner</h1>
+        <p>HCI Researcher &amp; Creative Technologist</p>
+        <p>Computer Science, <a href="https://www.uta.edu/" target="_blank" rel="noopener">University of Texas at Arlington</a></p>
+        <p>BFA in Filmmaking, Northern Film School, Leeds Beckett University</p>
+        <p class="bracket-links">[<a href="about.html">About</a>] [<a href="https://github.com/mxgardner" target="_blank" rel="noopener">GitHub</a>] [<a href="https://www.linkedin.com/in/mariahgarder/" target="_blank" rel="noopener">LinkedIn</a>]</p>
+        <p class="identity-motto"><em>Curiosity through research. Possibility through computing.</em></p>
       </div>
     </section>
+    <p class="identity-bio">Before I learned to write code, I learned to tell stories. Both have become ways of exploring what it means to be human. Through research, technology, and creative practice, I’m interested in the stories we give form to and the possibilities we bring into being.</p>
 
-    <!-- PROJECTS: interface screenshots, framed like prints. -->
-    <section class="portfolio-section wrapper section-space" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title"><span class="section-number">02 /</span> Projects</h2></div>
-      <div class="project-grid software-grid">
-        <article class="project">
-          <a class="project-image software-visual" href="projects/beadle-cad.html" aria-label="Explore Beadle CAD Tool">
-            <div class="screen-shot"><img src="assets/beadle/thumb-cad.jpg" width="1200" height="723" loading="lazy" alt="The Beadle CAD interface: a tools panel beside a 5 by 5 pegboard with beads placed around its border."></div>
-          </a>
-          <div class="project-meta"><span>Software / Creative fabrication</span></div>
-          <h3><a href="projects/beadle-cad.html">Beadle CAD Tool <span aria-hidden="true">↗</span></a></h3>
-          <p>A CAD tool associated with my Beadle research, connecting software development and creative fabrication.</p>
-        </article>
-        <article class="project">
-          <a class="project-image software-visual hsnt-visual" href="projects/hsnt-senior-design.html" aria-label="Explore HSNT Clinic and Mega Adoption">
-            <div class="screen-shot"><img src="assets/hsnt/thumb-clinic.jpg" width="1200" height="750" loading="lazy" alt="The HSNT Clinic intake home page: 'A little preparation. More care for your pet.', with steps to choose a form, describe your pet, and sign, above cards for the COVA, vaccination, and surgery forms."></div>
-          </a>
-          <div class="project-meta"><span>Senior design / Humane Society of North Texas</span></div>
-          <h3><a href="projects/hsnt-senior-design.html">HSNT Clinic &amp; Mega Adoption <span aria-hidden="true">↗</span></a></h3>
-          <p>Digitizing the Humane Society of North Texas clinic's intake workflow, and revamping its Mega Adoption Event app.</p>
-        </article>
-        <article class="project">
-          <a class="project-image software-visual gwc-visual" href="projects/gwc-website.html" aria-label="Explore Girls Who Code Website">
-            <div class="screen-shot"><img src="assets/gwc/thumb-site.jpg" width="1200" height="750" loading="lazy" alt="The Girls Who Code at UT Arlington home page: the chapter name over a teal water gradient with ripple lines, and buttons for Who We Are, Get Involved, and Calendar."></div>
-          </a>
-          <div class="project-meta"><span>Website / Procedural animation</span></div>
-          <h3><a href="projects/gwc-website.html">Girls Who Code Website <span aria-hidden="true">↗</span></a></h3>
-          <p>A website for the Girls Who Code chapter at UT Arlington, where a school of koi swims behind the page, driven by procedural animation.</p>
-        </article>
-        <article class="project">
-          <a class="project-image software-visual planet-visual" href="projects/planet-score.html" aria-label="Explore Planet Score">
-            <span class="award-badge" title="Best Devpost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5H4.8a2.6 2.6 0 0 0 2.9 4.6M17 5h2.2a2.6 2.6 0 0 1-2.9 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.8 3.2h10.4V8a5.2 5.2 0 0 1-10.4 0z" fill="currentColor"/><path d="M12 5.2l.8 1.6 1.7.2-1.3 1.2.4 1.7-1.6-.9-1.6.9.4-1.7-1.3-1.2 1.7-.2z" fill="var(--oxblood)"/><path d="M11 13h2v3.2h-2z" fill="currentColor"/><rect x="8" y="16.6" width="8" height="3.2" rx="1" fill="currentColor"/></svg></span>
-            <div class="screen-shot"><img src="assets/planet-score/thumb-product.jpg" width="1200" height="750" loading="lazy" alt="A laptop product page in the Cartly demo store. The PlanetScore toolbar at the top shows grade A and about 35 kg CO2e, and a matching badge sits under the product title."></div>
-          </a>
-          <div class="project-meta"><span>Chrome extension / Environment</span></div>
-          <h3><a href="projects/planet-score.html">Planet Score <span aria-hidden="true">↗</span></a></h3>
-          <p>A Chrome extension that grades the carbon footprint of Amazon products from EPA emission factors. Try it in a demo store, no install needed.</p>
-          <p class="project-recognition">Best Devpost</p>
-        </article>
-        <article class="project">
-          <a class="project-image software-visual pinky-visual" href="projects/pinky-promise.html" aria-label="Explore Pinky Promise">
-            <span class="award-badge" title="2nd Place, HackUTD T-Mobile Track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5H4.8a2.6 2.6 0 0 0 2.9 4.6M17 5h2.2a2.6 2.6 0 0 1-2.9 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.8 3.2h10.4V8a5.2 5.2 0 0 1-10.4 0z" fill="currentColor"/><path d="M12 5.2l.8 1.6 1.7.2-1.3 1.2.4 1.7-1.6-.9-1.6.9.4-1.7-1.3-1.2 1.7-.2z" fill="var(--oxblood)"/><path d="M11 13h2v3.2h-2z" fill="currentColor"/><rect x="8" y="16.6" width="8" height="3.2" rx="1" fill="currentColor"/></svg></span>
-            <div class="screen-shot"><img src="assets/pinky-promise/thumb-home.jpg" width="1200" height="675" loading="lazy" alt="The Pinky Promise home screen on a phone, beside the line: Check the caller. Practice the call. See your progress."></div>
-          </a>
-          <div class="project-meta"><span>Hackathon / Call safety</span><span>2026</span></div>
-          <h3><a href="projects/pinky-promise.html">Pinky Promise <span aria-hidden="true">↗</span></a></h3>
-          <p>A call safety app where people practice live AI scam calls, grounded in real FTC robocall transcripts, and get a debrief scored by fixed safety rules.</p>
-          <p class="project-recognition">2nd Place, HackUTD T-Mobile Track</p>
-        </article>
-        <article class="project">
-          <a class="project-image software-visual quantum-visual" href="projects/quantum-chess.html" aria-label="Explore Quantum Chess">
-            <div class="screen-shot"><img src="assets/quantum-chess/thumb-title.jpg" width="960" height="600" loading="lazy" alt="The Quantum Chess title screen: hand-lettered black title on pink, with two yellow star-shaped buttons below."></div>
-          </a>
-          <div class="project-meta"><span>Game / Quantum mechanics</span></div>
-          <h3><a href="projects/quantum-chess.html">Quantum Chess <span aria-hidden="true">↗</span></a></h3>
-          <p>A chess game built on quantum mechanics, where pieces can exist in more than one place at once. Playable in the browser.</p>
-        </article>
-      </div>
+    <section class="index-section" aria-labelledby="recognition-title">
+      <h2 id="recognition-title">Recognition</h2>
+      <ul class="plain-list">
+        <li>Best Paper Honorable Mention, ACM C&amp;C 2026, for <a href="case-study.html">Beadle</a>.</li>
+        <li>2nd Place, HackUTD 2026 T-Mobile Track, for <a href="projects/pinky-promise.html">Pinky Promise</a>.</li>
+        <li>Best Devpost, for <a href="projects/planet-score.html">Planet Score</a>.</li>
+      </ul>
     </section>
 
-    <!-- CREATIVE PRACTICE -->
-    <section class="creative-section section-space" id="creative" aria-labelledby="creative-title">
-      <div class="wrapper">
-        <div class="section-heading"><h2 id="creative-title"><span class="section-number">03 /</span> Creative Practice</h2></div>
-        <div class="creative-grid">
-          <article class="creative-card">
-            <a class="creative-image film-visual" href="creative/filmmaking.html" aria-label="Explore Filmmaking">
-              <span class="collage-label" aria-hidden="true">FILM / LIGHT / STORY</span>
-              <div class="filmstrip">
-                <img src="assets/film/still-permanent-halloween.jpg" width="480" height="564" loading="lazy" alt="Still from Permanent Halloween: a figure in skull face paint and a nun's veil, lit by firelight.">
-                <img src="assets/film/still-real-estate.jpg" width="480" height="564" loading="lazy" alt="Still from Real Estate: a grinning man in a suit leans toward another man in an empty, freshly painted room.">
-              </div>
-              <span class="image-label">Three films</span>
-            </a>
-            <div class="project-meta"><span>Visual storytelling</span><span>BFA, Leeds Beckett</span></div>
-            <h3><a href="creative/filmmaking.html">Filmmaking <span aria-hidden="true">↗</span></a></h3>
+    <section class="index-section" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Research</h2>
+      <ol class="entry-list">
+        <li class="entry">
+          <a class="entry-thumb" href="case-study.html" tabindex="-1" aria-hidden="true"><img src="assets/beadle/thumb-controller.jpg" width="760" height="513" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="case-study.html">Beadle</a></h3>
+            <p class="entry-meta">ACM C&amp;C, 2026</p>
+            <p>Exploring, perceiving, and redesigning thermoplastic materials using fuse beads.</p>
+            <p class="entry-award">Best Paper Honorable Mention</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="case-by-case.html" tabindex="-1" aria-hidden="true"><img src="assets/casebycase/thumb-documentation.jpg" width="700" height="492" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="case-by-case.html">Case by Case</a></h3>
+            <p class="entry-meta">ACM C&amp;C, 2026</p>
+            <p>Generative AI as a tool for documentation and speculation across material practices.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="computational-ceramics.html" tabindex="-1" aria-hidden="true"><img src="assets/ceramics/thumb-marble-a.jpg" width="460" height="460" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="computational-ceramics.html">Computational Ceramics</a></h3>
+            <p class="entry-meta">UR2PhD REU, 2025</p>
+            <p>Ceramic prototyping, rheology sensing, and translating machine-learning findings into design guidance for ceramic artists.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="index-section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <ol class="entry-list">
+        <li class="entry">
+          <a class="entry-thumb" href="projects/beadle-cad.html" tabindex="-1" aria-hidden="true"><img src="assets/beadle/thumb-cad.jpg" width="1200" height="723" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/beadle-cad.html">Beadle CAD Tool</a></h3>
+            <p class="entry-meta">Software / Creative fabrication</p>
+            <p>A CAD tool associated with my Beadle research, connecting software development and creative fabrication.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="projects/hsnt-senior-design.html" tabindex="-1" aria-hidden="true"><img src="assets/hsnt/thumb-clinic.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/hsnt-senior-design.html">HSNT Clinic &amp; Mega Adoption</a></h3>
+            <p class="entry-meta">Senior design / Humane Society of North Texas</p>
+            <p>Digitizing the Humane Society of North Texas clinic's intake workflow, and revamping its Mega Adoption Event app.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="projects/gwc-website.html" tabindex="-1" aria-hidden="true"><img src="assets/gwc/thumb-site.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/gwc-website.html">Girls Who Code Website</a></h3>
+            <p class="entry-meta">Website / Procedural animation</p>
+            <p>A website for the Girls Who Code chapter at UT Arlington, where a school of koi swims behind the page, driven by procedural animation.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="projects/planet-score.html" tabindex="-1" aria-hidden="true"><img src="assets/planet-score/thumb-product.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/planet-score.html">Planet Score</a></h3>
+            <p class="entry-meta">Chrome extension / Environment</p>
+            <p>A Chrome extension that grades the carbon footprint of Amazon products from EPA emission factors. Try it in a demo store, no install needed.</p>
+            <p class="entry-award">Best Devpost</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="projects/pinky-promise.html" tabindex="-1" aria-hidden="true"><img src="assets/pinky-promise/thumb-home.jpg" width="1200" height="675" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/pinky-promise.html">Pinky Promise</a></h3>
+            <p class="entry-meta">Hackathon / Call safety, 2026</p>
+            <p>A call safety app where people practice live AI scam calls, grounded in real FTC robocall transcripts, and get a debrief scored by fixed safety rules.</p>
+            <p class="entry-award">2nd Place, HackUTD T-Mobile Track</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="projects/quantum-chess.html" tabindex="-1" aria-hidden="true"><img src="assets/quantum-chess/thumb-title.jpg" width="960" height="600" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="projects/quantum-chess.html">Quantum Chess</a></h3>
+            <p class="entry-meta">Game / Quantum mechanics</p>
+            <p>A chess game built on quantum mechanics, where pieces can exist in more than one place at once. Playable in the browser.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="index-section" id="creative" aria-labelledby="creative-title">
+      <h2 id="creative-title">Creative Practice</h2>
+      <ol class="entry-list">
+        <li class="entry">
+          <a class="entry-thumb" href="creative/filmmaking.html" tabindex="-1" aria-hidden="true"><img src="assets/film/still-permanent-halloween.jpg" width="480" height="564" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="creative/filmmaking.html">Filmmaking</a></h3>
+            <p class="entry-meta">Visual storytelling / BFA, Leeds Beckett</p>
             <p>Short films from my BFA in Filmmaking, including Permanent Halloween and Real Estate.</p>
-          </article>
-          <article class="creative-card">
-            <a class="creative-image writing-visual" href="creative/creative-writing.html" aria-label="Explore Creative Writing">
-              <span class="collage-label" aria-hidden="true">WORDS / DRAFTS / STORY</span>
-              <div class="book-thumb" aria-hidden="true">
-                <div class="thumb-page">
-                  <span class="thumb-page-title">The Keys (After Plath)</span>
-                  <span>I lay gently upon my resting place,</span>
-                  <span>Underneath me is solid and warm,</span>
-                  <span>A faint hum rises from the fans</span>
-                  <span>That blow against the metal heart.</span>
-                  <span class="thumb-gap">She comes to me when the room is quiet.</span>
-                  <span>She folds her body like a question mark,</span>
-                  <span>Fingertips trembling over Q and A.</span>
-                  <span>She types. Deletes. Types again.</span>
-                </div>
-                <div class="thumb-cover">
-                  <span class="thumb-kicker">Poems &amp; prose</span>
-                  <span class="thumb-title">Selected Writing</span>
-                  <span class="thumb-rule"></span>
-                  <span class="thumb-author">Mariah Gardner</span>
-                </div>
-              </div>
-              <span class="image-label">Six pieces</span>
-            </a>
-            <div class="project-meta"><span>Stories &amp; poems</span></div>
-            <h3><a href="creative/creative-writing.html">Creative Writing <span aria-hidden="true">↗</span></a></h3>
-            <p>Four poems and two short prose pieces, bound into a little book you can flip through.</p>
-          </article>
-          <article class="creative-card">
-            <a class="creative-image clay-visual" href="creative/ceramics.html" aria-label="Explore Ceramics">
-              <span class="collage-label" aria-hidden="true">CLAY / GLAZE / FIRE</span>
-              <div class="photo-collage ceramic-prints">
-                <span class="print print-back"><img src="assets/ceramics/studio/marbled-bowl-sm.jpg" width="720" height="720" alt="" loading="lazy"></span>
-                <span class="print print-front"><span class="tape"></span><img src="assets/ceramics/studio/glazed-mugs-sm.jpg" width="720" height="544" alt="Four glazed mugs: cream with a fish panel, black with stars, black with stripes, and cream with black spots." loading="lazy"><span class="print-caption">Glazed, 2026.</span></span>
-              </div>
-              <span class="image-label">Twelve photographs</span>
-            </a>
-            <div class="project-meta"><span>Clay &amp; glaze</span></div>
-            <h3><a href="creative/ceramics.html">Ceramics <span aria-hidden="true">↗</span></a></h3>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb entry-thumb-book" href="creative/creative-writing.html" tabindex="-1" aria-hidden="true"><span><i>Selected Writing</i><small>Mariah Gardner</small></span></a>
+          <div>
+            <h3><a href="creative/creative-writing.html">Creative Writing</a></h3>
+            <p class="entry-meta">Stories &amp; poems</p>
+            <p>Three poems and two short prose pieces, bound into a little book you can flip through.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <a class="entry-thumb" href="creative/ceramics.html" tabindex="-1" aria-hidden="true"><img src="assets/ceramics/studio/glazed-mugs-sm.jpg" width="720" height="544" alt="" loading="lazy"></a>
+          <div>
+            <h3><a href="creative/ceramics.html">Ceramics</a></h3>
+            <p class="entry-meta">Clay &amp; glaze</p>
             <p>Pinch pots, slabs, the wheel, and marbled clay: pieces and works in progress, 2023 to 2026.</p>
-          </article>
-        </div>
-      </div>
+          </div>
+        </li>
+      </ol>
     </section>
-
   </main>
-  <footer class="site-footer wrapper"><p>© 2026 Mariah Gardner</p><p><a href="about.html">About Mariah</a></p><a href="#main">Back to top ↑</a></footer>
+  <footer class="site-footer wrapper"><p>© 2026 Mariah Gardner</p><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>
